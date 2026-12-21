@@ -1,5 +1,7 @@
 # Joshua Muellenbach
 
+Computer Science student at Rose-Hulman and Systems Developer at Gridlock Box, seeking a software engineering internship.
+
 AI tools, software and machines, built and tested end to end.
 
 [joshuamuellenbach.com](https://joshuamuellenbach.com)
