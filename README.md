@@ -31,8 +31,13 @@ I study computer science at Rose-Hulman and I'm looking for a **software enginee
 
 I wanted coding agents to stop repeating mistakes across sessions. I designed a system that gives them the relevant decisions and past failures. Closing an issue requires a passing check and my confirmation. The case study walks through what happens when either is missing.
 
+### [Context-aware autocomplete for Claude Code](https://joshuamuellenbach.com/projects/context-aware-autocomplete)
+
+It suggests folders, repositories and memory notes from my knowledge graph as I type, then inserts the pick with one keystroke. It cut false suggestions from 4,451 to 2,056 across 7,166 test keystrokes, with no loss in top-three accuracy.
+
 ## Systems engineering
 
+- **[Change Impact Engine](https://github.com/joshuamuellenbach25/change-impact-engine)** shows which drawings, work instructions, inspections and approvals a part revision affects, with the evidence path behind every answer. On 600 real Flutter commits, its update algorithm averaged 4 times the speed of standard incremental updates. [Project page](https://joshuamuellenbach.com/projects/change-impact-engine)
 - **[Blast Radius](https://github.com/joshuamuellenbach25/Blast-Radius)** selects tests for each SQLGlot patch. Its best score on the practice board was 215.6 seconds against a 1,614.1-second baseline, with zero missed failing tests.
 - **[Shopping Sessions](https://github.com/joshuamuellenbach25/Shopping-Sessions)** converts messy CSVs into two Parquet tables in Rust. It processed 20 million events in 0.85 seconds on the practice board.
 - **[Midwest Quantum](https://github.com/joshuamuellenbach25/Midwest-Quantum)** uses exact statevector simulation to find the highest-probability output of circuits up to 28 qubits.
