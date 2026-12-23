@@ -1,26 +1,38 @@
 # Joshua Muellenbach
 
-Computer Science student at Rose-Hulman and Systems Developer at Gridlock Box, seeking a software engineering internship.
+I build computer vision tools for rail inspection and warehouse safety. At Gridlock Box, I built software that turns phone scans into custom packaging designs.
 
-AI tools, software and machines, built and tested end to end.
+I study computer science at Rose-Hulman and I'm looking for a **software engineering internship**.
 
-[joshuamuellenbach.com](https://joshuamuellenbach.com)
+[Portfolio](https://joshuamuellenbach.com) · [Resume](https://joshuamuellenbach.com/resume) · [Contact](https://joshuamuellenbach.com/contact)
 
-## What I build
+## Applied AI
 
-**[RailReady](https://github.com/joshuamuellenbach25/RailReady)**: field-to-invoice software for rail inspection crews. A foreman captures photos, voice notes and measurements on the track, offline. The office confirms every AI finding before it reaches an estimate, and an accepted proposal creates exactly one work order. [Watch the 2-minute demo](https://github.com/joshuamuellenbach25/RailReady#demo).
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/joshuamuellenbach25/RailReady">RailReady</a></h3>
+      <a href="https://github.com/joshuamuellenbach25/RailReady#demo"><img src="https://raw.githubusercontent.com/joshuamuellenbach25/RailReady/main/docs/media/web-review.jpg" width="100%" alt="RailReady marks a rail joint and a possible damaged tie for review"></a>
+      <p>A rail crew can record photos and voice notes offline. Office staff check the model's findings before pricing a repair.</p>
+      <p>I field-tested the map and capture screen at VibeCon, then added map-based inspections, work orders, invoices and handoff checklists.</p>
+      <a href="https://github.com/joshuamuellenbach25/RailReady#demo">Watch the demo</a> · <a href="https://github.com/joshuamuellenbach25/RailReady#image-evaluation">Image evaluation</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/joshuamuellenbach25/Vast-Builders-Challenge-Andon-Factory-Workflow">Scribner</a></h3>
+      <a href="https://github.com/joshuamuellenbach25/Vast-Builders-Challenge-Andon-Factory-Workflow#screenshots"><img src="https://raw.githubusercontent.com/joshuamuellenbach25/Vast-Builders-Challenge-Andon-Factory-Workflow/main/docs/media/scribner-andon-board.jpg" width="100%" alt="Scribner's local demo shows a warehouse clip and an operator review queue"></a>
+      <p>When someone comes close to a moving vehicle, Scribner flags the clip for review using NVIDIA Cosmos captions and YOLO11 detections.</p>
+      <p>I connected VAST video search to the operator dashboard. We deployed on Kubernetes and used live video at the VAST Builders Challenge.</p>
+      <a href="https://github.com/0-Scribner/Vast-Builders-Challenge-Andon-Factory-Workflow/commit/57df441f75a9647ba9fb43882fd501db2b57a7e8">API changes</a> · <a href="https://github.com/0-Scribner/Vast-Builders-Challenge-Andon-Factory-Workflow/commit/e6dcce8c4da33ae9cbb6586a8b0e31626c4cd11c">Dashboard changes</a>
+    </td>
+  </tr>
+</table>
 
-**[Scribner](https://github.com/joshuamuellenbach25/Vast-Builders-Challenge-Andon-Factory-Workflow)**: a warehouse andon board that flags near misses in camera footage on NVIDIA Cosmos captions and YOLO11 (VAST Builders Challenge). I connected it to the event's video search tools, merged parallel streams of work and presented the demo.
+### [My AI development environment](https://joshuamuellenbach.com/projects/ai-development-environment)
 
-**[Blast Radius](https://github.com/joshuamuellenbach25/RWX---Blast-Radius)**: picks the tests each sqlglot patch can break and splits them across CI workers. Best practice score 215.6 s against a 1614.1 s run-everything baseline, with 0 missed failing tests.
+I wanted coding agents to stop repeating mistakes across sessions. I designed a system that gives them the relevant decisions and past failures. Closing an issue requires a passing check and my confirmation. The case study walks through what happens when either is missing.
 
-**[Shopping Sessions](https://github.com/joshuamuellenbach25/Databricks---Shopping-Sessions)**: a static Rust binary with a SIMD CSV tokenizer that turns messy click-stream files into exact Parquet tables. 0.85 s on the 20 million event practice board.
+## Systems engineering
 
-**[Midwest Quantum Hackathon](https://github.com/joshuamuellenbach25/Midwest-Quantum-Hackathon)**: exact statevector tools that find the peak bitstring of peaked quantum circuits, up to 28 qubits.
-
-## Stack
-
-- Languages: Python, Rust, TypeScript, JavaScript, Java, C++
-- AI: local LLMs, ONNX models, embeddings and semantic search, computer vision
-- Apps: FastAPI, React, React Native and Expo, MongoDB, SQLite
-- Infrastructure: Docker, Kubernetes, AWS, GCP, Azure
+- **[Blast Radius](https://github.com/joshuamuellenbach25/Blast-Radius)** selects tests for each SQLGlot patch. Its best score on the practice board was 215.6 seconds against a 1,614.1-second baseline, with zero missed failing tests.
+- **[Shopping Sessions](https://github.com/joshuamuellenbach25/Shopping-Sessions)** converts messy CSVs into two Parquet tables in Rust. It processed 20 million events in 0.85 seconds on the practice board.
+- **[Midwest Quantum](https://github.com/joshuamuellenbach25/Midwest-Quantum)** uses exact statevector simulation to find the most likely output of circuits up to 28 qubits.
