@@ -34,5 +34,5 @@ I wanted coding agents to stop repeating mistakes across sessions. I designed a 
 ## Systems engineering
 
 - **[Blast Radius](https://github.com/joshuamuellenbach25/Blast-Radius)** selects tests for each SQLGlot patch. Its best score on the practice board was 215.6 seconds against a 1,614.1-second baseline, with zero missed failing tests.
-- **[Shopping Sessions](https://github.com/joshuamuellenbach25/Shopping-Sessions)** converts messy CSVs into two Parquet tables in Rust. Its best practice-board run took 0.85 seconds.
+- **[Shopping Sessions](https://github.com/joshuamuellenbach25/Shopping-Sessions)** converts messy CSVs into two Parquet tables in Rust. It processed 20 million events in 0.85 seconds on the practice board.
 - **[Midwest Quantum](https://github.com/joshuamuellenbach25/Midwest-Quantum)** uses exact statevector simulation to find the highest-probability output of circuits up to 28 qubits.
