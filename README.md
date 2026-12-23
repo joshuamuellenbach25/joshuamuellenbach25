@@ -12,14 +12,14 @@ I study computer science at Rose-Hulman and I'm looking for a **software enginee
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/joshuamuellenbach25/RailReady">RailReady</a></h3>
-      <a href="https://github.com/joshuamuellenbach25/RailReady#demo"><img src="https://raw.githubusercontent.com/joshuamuellenbach25/RailReady/main/docs/media/web-review.jpg" width="100%" alt="RailReady marks a rail joint and a possible damaged tie for review"></a>
+      <a href="https://github.com/joshuamuellenbach25/RailReady#demo"><img src="https://raw.githubusercontent.com/joshuamuellenbach25/joshuamuellenbach25/main/media/railready.jpg" width="100%" alt="RailReady marks a rail joint and a possible damaged tie for review"></a>
       <p>A rail crew can record photos and voice notes offline. Office staff check the model's findings before pricing a repair.</p>
       <p>I field-tested the map and capture screen at VibeCon, then added map-based inspections, work orders, invoices and handoff checklists.</p>
       <a href="https://github.com/joshuamuellenbach25/RailReady#demo">Watch the demo</a> · <a href="https://github.com/joshuamuellenbach25/RailReady#image-evaluation">Image evaluation</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/joshuamuellenbach25/Vast-Builders-Challenge-Andon-Factory-Workflow">Scribner</a></h3>
-      <a href="https://github.com/joshuamuellenbach25/Vast-Builders-Challenge-Andon-Factory-Workflow#screenshots"><img src="https://raw.githubusercontent.com/joshuamuellenbach25/Vast-Builders-Challenge-Andon-Factory-Workflow/main/docs/media/scribner-andon-board.jpg" width="100%" alt="Scribner's local demo shows a warehouse clip and an operator review queue"></a>
+      <a href="https://github.com/joshuamuellenbach25/Vast-Builders-Challenge-Andon-Factory-Workflow#screenshots"><img src="https://raw.githubusercontent.com/joshuamuellenbach25/joshuamuellenbach25/main/media/scribner.jpg" width="100%" alt="Scribner's local demo shows a warehouse clip and an operator review queue"></a>
       <p>When someone comes close to a moving vehicle, Scribner flags the clip for review using NVIDIA Cosmos captions and YOLO11 detections.</p>
       <p>I connected VAST video search to the operator dashboard. We deployed on Kubernetes and used live video at the VAST Builders Challenge.</p>
       <a href="https://github.com/0-Scribner/Vast-Builders-Challenge-Andon-Factory-Workflow/commit/57df441f75a9647ba9fb43882fd501db2b57a7e8">API changes</a> · <a href="https://github.com/0-Scribner/Vast-Builders-Challenge-Andon-Factory-Workflow/commit/e6dcce8c4da33ae9cbb6586a8b0e31626c4cd11c">Dashboard changes</a>
