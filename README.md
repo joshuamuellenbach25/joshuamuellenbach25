@@ -12,7 +12,7 @@ I study computer science at Rose-Hulman and I'm looking for a **software enginee
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/joshuamuellenbach25/RailReady">RailReady</a></h3>
-      <a href="https://github.com/joshuamuellenbach25/RailReady#demo"><img src="https://raw.githubusercontent.com/joshuamuellenbach25/joshuamuellenbach25/main/media/railready.jpg" width="100%" alt="RailReady marks a rail joint and a possible damaged tie for review"></a>
+      <a href="https://github.com/joshuamuellenbach25/RailReady#demo"><img src="https://raw.githubusercontent.com/joshuamuellenbach25/joshuamuellenbach25/main/media/railready.jpg" width="100%" alt="RailReady marks a rail joint and a damaged tie for review"></a>
       <p>A rail crew can record photos and voice notes offline. Office staff check the model's findings before pricing a repair.</p>
       <p>I field-tested the map and capture screen at VibeCon, then added map-based inspections, work orders, invoices and handoff checklists.</p>
       <a href="https://github.com/joshuamuellenbach25/RailReady#demo">Watch the demo</a> · <a href="https://github.com/joshuamuellenbach25/RailReady#image-evaluation">Image evaluation</a>
