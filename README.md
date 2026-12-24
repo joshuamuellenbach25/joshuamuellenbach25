@@ -37,7 +37,7 @@ It suggests folders, repositories and memory notes from my knowledge graph as I 
 
 ## Systems engineering
 
-- **[Change Impact Engine](https://github.com/joshuamuellenbach25/change-impact-engine)** shows which drawings, work instructions, inspections and approvals a part revision affects, with the evidence path behind every answer. On 600 real Flutter commits, its update algorithm averaged 4 times the speed of standard incremental updates. [Project page](https://joshuamuellenbach.com/projects/change-impact-engine)
+- **[Change Impact Engine](https://github.com/joshuamuellenbach25/change-impact-engine)** shows which drawings, work instructions, inspections and approvals a part revision affects, with the evidence path behind every answer. On 600 real Flutter commits, its update algorithm averaged 3.98 times the speed of standard incremental updates. [Project page](https://joshuamuellenbach.com/projects/change-impact-engine)
 - **[Blast Radius](https://github.com/joshuamuellenbach25/Blast-Radius)** selects tests for each SQLGlot patch. Its best score on the practice board was 215.6 seconds against a 1,614.1-second baseline, with zero missed failing tests.
-- **[Shopping Sessions](https://github.com/joshuamuellenbach25/Shopping-Sessions)** converts messy CSVs into two Parquet tables in Rust. It processed 20 million events in 0.85 seconds on the practice board.
+- **[Shopping Sessions](https://github.com/joshuamuellenbach25/Shopping-Sessions)** converts messy CSVs into two Parquet tables in Rust. It processed the practice board's hidden event set in 0.85 seconds.
 - **[Midwest Quantum](https://github.com/joshuamuellenbach25/Midwest-Quantum)** uses exact statevector simulation to find the highest-probability output of circuits up to 28 qubits.
