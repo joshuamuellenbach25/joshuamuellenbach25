@@ -1,6 +1,6 @@
 # Joshua Muellenbach
 
-I build computer vision tools for rail inspection and warehouse safety. At Gridlock Box, I built software that turns phone scans into custom packaging designs.
+I build computer vision tools for rail inspection and warehouse safety. At Gridlock Box LLC, I built software that turns phone scans into custom packaging designs.
 
 I study computer science at Rose-Hulman and I'm applying for **Summer 2027 AI and data science internships**.
 
