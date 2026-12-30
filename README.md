@@ -2,7 +2,7 @@
 
 I build computer vision tools for rail inspection and warehouse safety. At Gridlock Box, I built software that turns phone scans into custom packaging designs.
 
-I study computer science at Rose-Hulman and I'm looking for a **software engineering internship**.
+I study computer science at Rose-Hulman and I'm applying for **Summer 2027 AI and data science internships**.
 
 [Portfolio](https://joshuamuellenbach.com) · [Resume](https://joshuamuellenbach.com/resume) · [Contact](https://joshuamuellenbach.com/contact)
 
